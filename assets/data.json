@@ -382,7 +382,133 @@
   "Swift": 1232,
   "TypeScript": 1416017
  },
- "updated": "2026-11-29T21:10+05:30",
+ "projects": [
+  {
+   "description": "Free, privacy-first, ATS-friendly resume builder for Indian students and freshers. No sign-up, PDF + DOCX export, ATS score, optional bring-your-own-key AI.",
+   "language": "TypeScript",
+   "languages": {
+    "CSS": 13765,
+    "JavaScript": 527,
+    "TypeScript": 520162
+   },
+   "name": "hirecraft",
+   "pushed_at": "2026-11-27T18:14:45Z",
+   "stars": 0,
+   "topics": [
+    "ats",
+    "india",
+    "nextjs",
+    "react-pdf",
+    "resume-builder",
+    "students",
+    "tailwindcss",
+    "typescript"
+   ]
+  },
+  {
+   "description": "Local-first AI clipping studio that turns long gameplay videos into vertical and landscape highlight clips using Gemini Flash, FFmpeg, FastAPI and Next.js.",
+   "language": "Python",
+   "languages": {
+    "Dockerfile": 582,
+    "JavaScript": 61,
+    "Python": 78963,
+    "TypeScript": 64038
+   },
+   "name": "Addy_clips",
+   "pushed_at": "2026-11-27T18:14:47Z",
+   "stars": 0,
+   "topics": [
+    "docker",
+    "fastapi",
+    "ffmpeg",
+    "gaming",
+    "gemini",
+    "nextjs",
+    "shorts",
+    "video-clipping"
+   ]
+  },
+  {
+   "description": "CareSight \u2013 real-time AI fall detection with YOLOv8, FastAPI and Next.js",
+   "language": "HTML",
+   "languages": {
+    "CSS": 15862,
+    "HTML": 392527,
+    "JavaScript": 465,
+    "Python": 72302,
+    "Shell": 3139,
+    "Standard ML": 640,
+    "TypeScript": 287245
+   },
+   "name": "fall-detection",
+   "pushed_at": "2026-10-28T07:23:15Z",
+   "stars": 0,
+   "topics": [
+    "computer-vision",
+    "fall-detection",
+    "fastapi",
+    "nextjs",
+    "pytorch",
+    "yolov8"
+   ]
+  },
+  {
+   "description": "HomeWorth \u2013 ML house price prediction web app (Next.js + scikit-learn)",
+   "language": "JavaScript",
+   "languages": {
+    "Batchfile": 9436,
+    "CSS": 20655,
+    "JavaScript": 578555,
+    "Python": 35829,
+    "Shell": 8827,
+    "TypeScript": 94832
+   },
+   "name": "HousePricePrediction",
+   "pushed_at": "2026-10-28T07:23:04Z",
+   "stars": 0,
+   "topics": [
+    "house-price-prediction",
+    "machine-learning",
+    "nextjs",
+    "python",
+    "tailwindcss"
+   ]
+  },
+  {
+   "description": "Quiz-based learning platform. Vite + Firebase with Vercel serverless API routes.",
+   "language": "JavaScript",
+   "languages": {
+    "CSS": 145009,
+    "HTML": 6152,
+    "JavaScript": 1065667,
+    "PLpgSQL": 113956
+   },
+   "name": "dyansetu",
+   "pushed_at": "2026-10-22T09:46:42Z",
+   "stars": 0,
+   "topics": []
+  },
+  {
+   "description": "My personal portfolio and case studies \u2013 Next.js + Tailwind CSS",
+   "language": "TypeScript",
+   "languages": {
+    "CSS": 165427,
+    "HTML": 292883,
+    "JavaScript": 559,
+    "Standard ML": 458,
+    "TypeScript": 310286
+   },
+   "name": "Portfolio",
+   "pushed_at": "2026-11-24T14:39:14Z",
+   "stars": 0,
+   "topics": [
+    "nextjs",
+    "portfolio",
+    "tailwindcss"
+   ]
+  }
+ ],
+ "updated": "2026-11-29T21:17+05:30",
  "weather": {
   "cloud": 89,
   "code": 3,

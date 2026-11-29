@@ -29,6 +29,10 @@ LON = float(os.environ.get("LON", "77.12"))
 TZ = dt.timezone(dt.timedelta(hours=5, minutes=30))  # IST
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 EXTRA_REPOS = {"dyansetu"}  # forks that are really mine
+# Showcase cards, in order (two per row in the README)
+PROJECTS = os.environ.get(
+    "PROJECTS", "hirecraft,Addy_clips,fall-detection,HousePricePrediction,dyansetu,Portfolio"
+).split(",")
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 CACHE = ASSETS / "data.json"
@@ -123,6 +127,22 @@ def fetch_languages():
         for lang, n in gh(r["languages_url"]).items():
             totals[lang] = totals.get(lang, 0) + n
     return totals
+
+
+def fetch_projects():
+    out = []
+    for name in PROJECTS:
+        r = gh(f"https://api.github.com/repos/{USER}/{name}")
+        out.append({
+            "name": r["name"],
+            "description": r.get("description") or "",
+            "topics": r.get("topics") or [],
+            "stars": r["stargazers_count"],
+            "pushed_at": r["pushed_at"],
+            "language": r.get("language") or "",
+            "languages": gh(r["languages_url"]),
+        })
+    return out
 
 
 # --------------------------------------------------------------- helpers
@@ -476,6 +496,112 @@ def season_svg(days, today, year_total):
     return "\n".join(o)
 
 
+
+# --------------------------------------------------------------- project cards
+def ago(iso, now):
+    t = dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    s = (now - t).total_seconds()
+    for unit, n in (("y", 31536000), ("mo", 2592000), ("d", 86400), ("h", 3600), ("m", 60)):
+        if s >= n:
+            return f"{int(s // n)}{unit} ago"
+    return "just now"
+
+
+def wrap(text, width, lines):
+    words, rows, cur = text.split(), [], ""
+    for wd in words:
+        if len(cur) + len(wd) + (1 if cur else 0) <= width:
+            cur = f"{cur} {wd}".strip()
+        else:
+            rows.append(cur)
+            cur = wd
+    if cur:
+        rows.append(cur)
+    if len(rows) > lines:
+        rows = rows[:lines]
+        rows[-1] = rows[-1][: width - 1].rstrip(" .,") + "…"
+    return rows
+
+
+def ring(cx, cy, r, langs):
+    """Language donut: one arc per language, biggest first."""
+    total = sum(langs.values()) or 1
+    top = sorted(langs.items(), key=lambda kv: -kv[1])
+    o, start = [], -90.0
+    circ = 2 * math.pi * r
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#1f2633" stroke-width="7"/>')
+    for i, (lang, n) in enumerate(top[:5]):
+        frac = n / total
+        if frac < 0.01:
+            continue
+        col = LANG_COLORS.get(lang, "#7bc47f")
+        dash = max(circ * frac - 1.5, 0.5)
+        o.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{col}" stroke-width="7" '
+                 f'stroke-dasharray="{dash:.1f} {circ:.1f}" transform="rotate({start:.1f} {cx} {cy})">'
+                 f'<animate attributeName="stroke-dasharray" from="0 {circ:.1f}" to="{dash:.1f} {circ:.1f}" '
+                 f'dur="1.2s" begin="{i * 0.15:.2f}s" fill="freeze"/></circle>')
+        start += 360 * frac
+    pct = round(100 * top[0][1] / total) if top else 0
+    o.append(f'<text x="{cx}" y="{cy + 4}" text-anchor="middle" font-family="{FONT}" font-size="11.5" '
+             f'font-weight="700" fill="#e6edf3">{pct}%</text>')
+    return "".join(o), (top[0][0] if top else "")
+
+
+def project_svg(p, now, idx):
+    W, H = 440, 168
+    glow = ["#2f81f7", "#3fb950", "#a371f7", "#f78166", "#2f81f7", "#3fb950"][idx % 6]
+    fresh = (now - dt.datetime.fromisoformat(p["pushed_at"].replace("Z", "+00:00"))).days <= 7
+    donut, top_lang = ring(372, 96, 24, p["languages"] or ({p["language"]: 1} if p["language"] else {}))
+    star_col = LANG_COLORS.get(top_lang, "#e3b341")
+    chips = (p["topics"] or [x for x in [p["language"]] if x])
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
+         f'role="img" aria-label="{esc(p["name"])}: {esc(p["description"])}">',
+         "<defs>"
+         f'<radialGradient id="g" cx="{"15%" if idx % 2 == 0 else "85%"}" cy="0%" r="80%">'
+         f'<stop offset="0" stop-color="{glow}" stop-opacity=".22"/>'
+         f'<stop offset="1" stop-color="{glow}" stop-opacity="0"/></radialGradient>'
+         '<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111722"/>'
+         '<stop offset="1" stop-color="#0c1018"/></linearGradient></defs>',
+         "<style>@keyframes cur{0%,49%{opacity:1}50%,100%{opacity:0}}.cu{animation:cur 1.1s steps(1) infinite}"
+         "@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}.pu{animation:pulse 2s ease-in-out infinite}</style>",
+         f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="url(#bg)"/>',
+         f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="url(#g)"/>',
+         f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="none" stroke="#3b6fd1" stroke-opacity=".75"/>',
+         f'<line x1="1" y1="30" x2="{W - 1}" y2="30" stroke="#3b6fd1" stroke-opacity=".45"/>',
+         f'<text x="16" y="20" font-family="{FONT}" font-size="10.5" fill="#8b98ad">'
+         f'<tspan fill="#58a6ff">•</tspan>  {esc(p["name"])}</text>',
+         f'<circle class="{"pu" if fresh else "st0"}" cx="{W - 18}" cy="16" r="4" '
+         f'fill="{"#3fb950" if fresh else "#6e7681"}"/>']
+    name = p["name"]
+    o.append(f'<text x="16" y="58" font-family="{FONT}" font-size="17" font-weight="700" fill="#f0f6fc">'
+             f'{esc(name)}<tspan class="cu" fill="#58a6ff" font-weight="400"> _</tspan></text>')
+    for i, line in enumerate(wrap(p["description"], 46, 2)):
+        o.append(f'<text x="16" y="{80 + i * 16}" font-family="{FONT}" font-size="11" fill="#9aa7b8">{esc(line)}</text>')
+    x = 16
+    for t in chips:
+        w = len(t) * 6.2 + 18
+        if x + w > 330:
+            break
+        o.append(f'<rect x="{x}" y="{112}" width="{w:.0f}" height="18" rx="9" fill="#13233d" stroke="#2f5fa8" stroke-opacity=".8"/>'
+                 f'<text x="{x + w / 2:.0f}" y="{124.5}" text-anchor="middle" font-family="{FONT}" font-size="9.5" fill="#79b8ff">{esc(t)}</text>')
+        x += w + 6
+    o.append(f'<text x="16" y="152" font-family="{FONT}" font-size="11" fill="#8b98ad">'
+             f'<tspan fill="{star_col}">★</tspan> {p["stars"]}</text>'
+             f'<text x="56" y="152" font-family="{FONT}" font-size="11" fill="#8b98ad">updated {ago(p["pushed_at"], now)}</text>')
+    o.append(donut)
+    o.append("</svg>")
+    return "\n".join(o)
+
+
+def projects_header_svg(n):
+    W, H = 880, 44
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Projects">'
+            f'<text x="6" y="24" font-family="{FONT}" font-size="13" letter-spacing="2.5" fill="#58a6ff">PROJECTS.LIST</text>'
+            f'<text x="160" y="24" font-family="{FONT}" font-size="11" fill="#8b98ad">./projects.sh --all</text>'
+            f'<text x="{W - 6}" y="24" text-anchor="end" font-family="{FONT}" font-size="11" fill="#8b98ad">{n} projects</text>'
+            f'<line x1="4" y1="36" x2="{W - 4}" y2="36" stroke="#3b6fd1" stroke-width="1.5" stroke-opacity=".7"/></svg>')
+
+
 # --------------------------------------------------------------- main
 def main():
     ASSETS.mkdir(exist_ok=True)
@@ -484,7 +610,7 @@ def main():
     if os.environ.get("FAKE_NOW"):
         now = dt.datetime.fromisoformat(os.environ["FAKE_NOW"]).replace(tzinfo=TZ)
 
-    for key, fn in (("weather", fetch_weather), ("days", fetch_days), ("langs", fetch_languages)):
+    for key, fn in (("weather", fetch_weather), ("days", fetch_days), ("langs", fetch_languages), ("projects", fetch_projects)):
         if os.environ.get("OFFLINE"):
             break
         try:
@@ -509,6 +635,12 @@ def main():
     (ASSETS / "scene.svg").write_text(scene_svg(now, w, weeks, year_total))
     (ASSETS / "beds.svg").write_text(beds_svg(langs))
     (ASSETS / "season.svg").write_text(season_svg(days, today, year_total))
+    projects = cache.get("projects", [])
+    if projects:
+        (ASSETS / "projects").mkdir(exist_ok=True)
+        (ASSETS / "projects" / "header.svg").write_text(projects_header_svg(len(projects)))
+        for i, p in enumerate(projects):
+            (ASSETS / "projects" / f"{p['name']}.svg").write_text(project_svg(p, now, i))
     cache["updated"] = now.isoformat(timespec="minutes")
     CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True))
     print("rendered", cache["updated"], WEATHER.get(w["code"]), f'{w["temp"]}C', "year", year_total)

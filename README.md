@@ -8,10 +8,22 @@ Student developer · AI/ML + full-stack · Next.js, Python, YOLOv8 · Tech creat
 
 [Website](https://avadhutgiri.in) · [Instagram](https://instagram.com/techie.addy) · [Email](mailto:avadhutgiri123@gmail.com)
 
-### 🌱 What I'm growing
-
-| Project | What it does | Stack | Live |
-|
+<p align="center">
+  <img src="assets/projects/header.svg" width="100%" alt="Projects"/>
+</p>
+<p align="center">
+  <a href="https://github.com/avadhutgiri12/hirecraft"><img src="assets/projects/hirecraft.svg" width="49%" alt="hirecraft"/></a>
+  <a href="https://github.com/avadhutgiri12/Addy_clips"><img src="assets/projects/Addy_clips.svg" width="49%" alt="Addy_clips"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/avadhutgiri12/fall-detection"><img src="assets/projects/fall-detection.svg" width="49%" alt="fall-detection"/></a>
+  <a href="https://github.com/avadhutgiri12/HousePricePrediction"><img src="assets/projects/HousePricePrediction.svg" width="49%" alt="HousePricePrediction"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/avadhutgiri12/dyansetu"><img src="assets/projects/dyansetu.svg" width="49%" alt="dyansetu"/></a>
+  <a href="https://github.com/avadhutgiri12/Portfolio"><img src="assets/projects/Portfolio.svg" width="49%" alt="Portfolio"/></a>
+</p>
+<p align="center"><sub>Live: <a href="https://hirecraftt.vercel.app">HireCraft</a> · <a href="https://caresightai.vercel.app">CareSight</a> · <a href="https://homeworth-delta.vercel.app">HomeWorth</a> · <a href="https://www.dnyansetu.online">DnyanSetu</a> · <a href="https://avadhutgiri.in">Portfolio</a></sub></p>
 
 <p align="center">
   <img src="assets/beds.svg" width="100%" alt="Languages across my repos"/>
