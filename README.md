@@ -1,16 +1,28 @@
-<h1 align="center">Hi, I'm Avadhut Giri 👋</h1>
-<p align="center"><b>Student developer · AI/ML + full-stack · Tech creator at <a href="https://instagram.com/techie.addy">@techie.addy</a></b></p>
-<p align="center">I build real products: AI fall detection, ML price prediction, and web apps my college actually runs on.</p>
-
 <p align="center">
-  <a href="https://avadhutgiri.in"><img src="https://img.shields.io/badge/Portfolio-avadhutgiri.in-000?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://instagram.com/techie.addy"><img src="https://img.shields.io/badge/Instagram-@techie.addy-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="mailto:avadhutgiri123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="assets/scene.svg" width="100%" alt="A live sky over Maharashtra and a garden that grows with my GitHub contributions"/>
 </p>
 
----
+# Avadhut Giri
 
-### 🛠️ Tech Stack
+Student developer · AI/ML + full-stack · Next.js, Python, YOLOv8 · Tech creator at [@techie.addy](https://instagram.com/techie.addy). The sky above is the sky over Maharashtra, India right now. The garden grows with my contributions: one plant a week, taller when I ship more.
+
+[Website](https://avadhutgiri.in) · [Instagram](https://instagram.com/techie.addy) · [Email](mailto:avadhutgiri123@gmail.com)
+
+### 🌱 What I'm growing
+
+| Project | What it does | Stack | Live |
+|
+
+<p align="center">
+  <img src="assets/beds.svg" width="100%" alt="Languages across my repos"/>
+</p>
+<p align="center">
+  <img src="assets/season.svg" width="100%" alt="My last 26 weeks of contributions"/>
+</p>
+
+<details>
+<summary><b>🛠️ Tech stack</b></summary>
+<br/>
 
 **Languages**
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
@@ -40,27 +52,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
----
+</details>
 
-### 🚀 Featured Projects
-
-| Project | What it does | Stack | Live |
-|---|---|---|---|
-| [**HireCraft**](https://github.com/avadhutgiri12/hirecraft) | Free, privacy-first ATS resume builder for Indian freshers: ATS score, PDF + DOCX export, optional AI | Next.js, TypeScript, Tailwind CSS | [hirecraftt.vercel.app](https://hirecraftt.vercel.app) |
-| [**Addy Clips**](https://github.com/avadhutgiri12/Addy_clips) | Local-first AI studio that turns long gameplay videos into vertical and landscape highlight clips | FastAPI, Next.js, Gemini, FFmpeg, Docker | – |
-| [**CareSight – Fall Detection**](https://github.com/avadhutgiri12/fall-detection) | Real-time AI fall detection from video using YOLOv8 | Next.js, FastAPI, PyTorch | [caresightai.vercel.app](https://caresightai.vercel.app) |
-| [**HomeWorth – House Price Prediction**](https://github.com/avadhutgiri12/HousePricePrediction) | ML model that estimates property prices | Next.js, Python, scikit-learn | [homeworth-delta.vercel.app](https://homeworth-delta.vercel.app) |
-| [**DnyanSetu**](https://github.com/avadhutgiri12/dyansetu) | Bilingual student platform for my college: notes, quizzes, scholarships | Vite, Firebase, Supabase | [dnyansetu.online](https://www.dnyansetu.online) |
-| [**StoreWay**](https://github.com/avadhutgiri12/StoreWay) | AI-powered smart-city platform linking local retailers, delivery partners and citizens | Next.js, TypeScript | – |
-| [**Portfolio**](https://github.com/avadhutgiri12/Portfolio) | My personal portfolio and case studies | Next.js, Tailwind CSS | [avadhutgiri.in](https://avadhutgiri.in) |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=avadhutgiri12&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avadhutgiri12&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center"><i>Follow <a href="https://instagram.com/techie.addy">@techie.addy</a> for free AI tools and GitHub repos, explained in Hinglish.</i></p>
+<sub>Living Scene · the sky follows the real weather · redrawn every hour by a GitHub Action · follow <a href="https://instagram.com/techie.addy">@techie.addy</a> for free AI tools and GitHub repos, explained in Hinglish</sub>
