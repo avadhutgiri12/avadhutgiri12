@@ -368,12 +368,13 @@
   "2026-11-30": 0,
   "2026-12-01": 0,
   "2026-12-02": 0,
-  "2026-12-03": 6,
-  "2026-12-04": 2
+  "2026-12-03": 7,
+  "2026-12-04": 7,
+  "2026-12-05": 8
  },
  "langs": {
   "Batchfile": 9566,
-  "CSS": 352569,
+  "CSS": 288106,
   "Dockerfile": 582,
   "HTML": 871731,
   "JavaScript": 1695479,
@@ -385,7 +386,7 @@
   "Shell": 11966,
   "Standard ML": 1098,
   "Swift": 1232,
-  "TypeScript": 1334298
+  "TypeScript": 1305642
  },
  "projects": [
   {
@@ -497,14 +498,14 @@
    "description": "My personal portfolio and case studies \u2013 Next.js + Tailwind CSS",
    "language": "HTML",
    "languages": {
-    "CSS": 127255,
+    "CSS": 62792,
     "HTML": 292883,
     "JavaScript": 559,
     "Standard ML": 458,
-    "TypeScript": 228567
+    "TypeScript": 199911
    },
    "name": "Portfolio",
-   "pushed_at": "2026-12-03T20:04:44Z",
+   "pushed_at": "2026-12-05T03:02:52Z",
    "stars": 0,
    "topics": [
     "nextjs",
@@ -513,14 +514,14 @@
    ]
   }
  ],
- "updated": "2026-12-05T04:47+05:30",
+ "updated": "2026-12-05T13:25+05:30",
  "weather": {
-  "cloud": 93,
-  "code": 3,
-  "is_day": 0,
+  "cloud": 5,
+  "code": 0,
+  "is_day": 1,
   "sunrise": "2026-12-05T06:39",
   "sunset": "2026-12-05T17:44",
-  "temp": 23,
-  "wind": 11.6
+  "temp": 29,
+  "wind": 7.7
  }
 }
