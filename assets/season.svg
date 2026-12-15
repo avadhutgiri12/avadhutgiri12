@@ -179,8 +179,9 @@
 <rect class="c" style="animation-delay:0.72s" x="408" y="146" width="13" height="13" rx="3" fill="#1d2c22"/>
 <rect class="c" style="animation-delay:0.75s" x="424" y="50" width="13" height="13" rx="3" fill="#2f5a2c"/>
 <rect class="c" style="animation-delay:0.75s" x="424" y="66" width="13" height="13" rx="3" fill="#1d2c22"/>
+<rect class="c" style="animation-delay:0.75s" x="424" y="82" width="13" height="13" rx="3" fill="#1d2c22"/>
 <text x="480" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.5" fill="#8aa596">WATERED IN A ROW</text>
-<text x="480" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#e7efe9">1 day</text>
+<text x="480" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#e7efe9">0 days</text>
 <text x="480" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.5" fill="#8aa596">LONGEST BLOOM</text>
 <text x="480" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#e7efe9">16 days</text>
 <text x="480" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.5" fill="#8aa596">SEEDS THIS YEAR</text>
