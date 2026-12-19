@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Living scene: CLEAR over MAHARASHTRA, INDIA">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Living scene: PARTLY CLOUDY over MAHARASHTRA, INDIA">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7fd0"/><stop offset=".6" stop-color="#6fb2e8"/><stop offset="1" stop-color="#bfe3f5"/></linearGradient>
 <radialGradient id="glow"><stop offset="0" stop-color="#fff6c8" stop-opacity=".55"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient>
@@ -9,6 +9,9 @@
 <g clip-path="url(#card)">
 <rect width="880" height="300" fill="url(#sky)"/>
 <g opacity="1"><circle cx="690" cy="70" r="80" fill="url(#sunglow)"/><circle cx="690" cy="70" r="22" fill="#ffd45e"/></g>
+<g class="cl" style="animation-duration:219s;animation-delay:-175s"><g transform="translate(536 82) scale(1.00)" fill="#c9cfe0" opacity=".92"><ellipse cx="60" cy="20" rx="46" ry="16"/><ellipse cx="38" cy="12" rx="24" ry="16"/><ellipse cx="74" cy="6" rx="28" ry="18"/></g></g>
+<g class="cl" style="animation-duration:159s;animation-delay:-92s"><g transform="translate(379 103) scale(1.27)" fill="#c9cfe0" opacity=".92"><ellipse cx="60" cy="20" rx="46" ry="16"/><ellipse cx="38" cy="12" rx="24" ry="16"/><ellipse cx="74" cy="6" rx="28" ry="18"/></g></g>
+<g class="cl" style="animation-duration:166s;animation-delay:-156s"><g transform="translate(722 74) scale(0.93)" fill="#c9cfe0" opacity=".92"><ellipse cx="60" cy="20" rx="46" ry="16"/><ellipse cx="38" cy="12" rx="24" ry="16"/><ellipse cx="74" cy="6" rx="28" ry="18"/></g></g>
 <path d="M0 205 C120 160 230 175 330 196 C430 216 520 150 640 168 C740 182 820 196 880 186 L880 300 L0 300Z" fill="#6a9a7a"/>
 <path d="M0 232 C150 205 260 220 380 230 C520 242 600 200 720 214 C800 222 850 230 880 226 L880 300 L0 300Z" fill="#4f8a5a"/>
 <rect x="108" y="227" width="4" height="35" fill="#3b2a1a"/>
@@ -23,10 +26,10 @@
 <path d="M202.4 262 l-2 -3 M202.4 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
 <path d="M215.2 262 l-2 -3 M215.2 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
 <path d="M227.9 262 l-2 -3 M227.9 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
-<g class="pl" style="animation-delay:1.2s"><path d="M240.7 262 q0.3 -12.4 0 -24.9" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M240.7 250.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:1.2s"><path d="M240.7 262 q-0.2 -12.4 0 -24.9" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M240.7 250.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="240.7" cy="237.1" r="1.8" fill="#5f9e3a"/>
 </g>
-<g class="pl" style="animation-delay:1.6s"><path d="M253.5 262 q0.0 -6.5 0 -13.1" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M253.5 256.1 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:1.6s"><path d="M253.5 262 q-1.4 -6.5 0 -13.1" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M253.5 256.1 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="253.5" cy="248.9" r="1.8" fill="#5f9e3a"/>
 </g>
 <path d="M266.2 262 l-2 -3 M266.2 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
@@ -34,7 +37,7 @@
 <path d="M291.8 262 l-2 -3 M291.8 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
 <path d="M304.5 262 l-2 -3 M304.5 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
 <path d="M317.3 262 l-2 -3 M317.3 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
-<g class="pl" style="animation-delay:1.2s"><path d="M330.1 262 q1.7 -9.1 0 -18.2" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M330.1 253.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:1.2s"><path d="M330.1 262 q1.9 -9.1 0 -18.2" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M330.1 253.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="330.1" cy="243.8" r="1.8" fill="#5f9e3a"/>
 </g>
 <path d="M342.8 262 l-2 -3 M342.8 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
@@ -56,54 +59,52 @@
 <path d="M547.2 262 l-2 -3 M547.2 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
 <path d="M572.7 262 l-2 -3 M572.7 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
 <path d="M585.5 262 l-2 -3 M585.5 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
-<g class="pl" style="animation-delay:1.2s"><path d="M598.2 262 q1.8 -6.5 0 -13.1" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M598.2 256.1 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:1.2s"><path d="M598.2 262 q1.0 -6.5 0 -13.1" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M598.2 256.1 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="598.2" cy="248.9" r="1.8" fill="#5f9e3a"/>
 </g>
-<g class="pl" style="animation-delay:1.6s"><path d="M611.0 262 q1.3 -8.4 0 -16.8" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M611.0 254.4 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:1.6s"><path d="M611.0 262 q0.2 -8.4 0 -16.8" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M611.0 254.4 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="611.0" cy="245.2" r="1.8" fill="#5f9e3a"/>
 </g>
 <path d="M623.8 262 l-2 -3 M623.8 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
-<g class="pl" style="animation-delay:1.6s"><path d="M700.4 262 q1.8 -8.4 0 -16.8" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M700.4 254.4 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:1.6s"><path d="M700.4 262 q1.3 -8.4 0 -16.8" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M700.4 254.4 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="700.4" cy="245.2" r="1.8" fill="#5f9e3a"/>
 </g>
 <path d="M713.2 262 l-2 -3 M713.2 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
-<g class="pl" style="animation-delay:2.4s"><path d="M725.9 262 q2.7 -7.6 0 -15.2" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M725.9 255.2 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:2.4s"><path d="M725.9 262 q-2.1 -7.6 0 -15.2" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M725.9 255.2 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="725.9" cy="246.8" r="1.8" fill="#5f9e3a"/>
 </g>
-<g class="pl" style="animation-delay:0.0s"><path d="M738.7 262 q-1.9 -13.5 0 -27.0" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M738.7 249.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:0.0s"><path d="M738.7 262 q-2.7 -13.5 0 -27.0" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M738.7 249.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="738.7" cy="235.0" r="1.8" fill="#5f9e3a"/>
 </g>
-<g class="pl" style="animation-delay:0.4s"><path d="M751.5 262 q0.5 -23.3 0 -46.7" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M751.5 241.0 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:0.4s"><path d="M751.5 262 q-3.0 -23.3 0 -46.7" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M751.5 241.0 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="751.5" cy="215.3" r="4.2" fill="#ffffff"/>
 </g>
-<g class="pl" style="animation-delay:0.8s"><path d="M764.2 262 q0.1 -26.0 0 -52.0" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M764.2 238.6 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:0.8s"><path d="M764.2 262 q-1.9 -26.0 0 -52.0" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M764.2 238.6 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="764.2" cy="210.0" r="4.8" fill="#9be15d"/>
 </g>
-<g class="pl" style="animation-delay:1.2s"><path d="M777.0 262 q-0.2 -16.4 0 -32.9" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M777.0 247.2 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:1.2s"><path d="M777.0 262 q2.4 -16.4 0 -32.9" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M777.0 247.2 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="777.0" cy="229.1" r="3.0" fill="#f4d35e"/>
 </g>
-<g class="pl" style="animation-delay:1.6s"><path d="M789.8 262 q-0.7 -12.4 0 -24.9" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M789.8 250.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:1.6s"><path d="M789.8 262 q2.2 -12.4 0 -24.9" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M789.8 250.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="789.8" cy="237.1" r="1.8" fill="#5f9e3a"/>
 </g>
-<g class="pl" style="animation-delay:2.0s"><path d="M802.5 262 q-1.5 -9.1 0 -18.2" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M802.5 253.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:2.0s"><path d="M802.5 262 q1.6 -9.1 0 -18.2" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M802.5 253.8 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="802.5" cy="243.8" r="1.8" fill="#5f9e3a"/>
 </g>
-<g class="pl" style="animation-delay:2.4s"><path d="M815.3 262 q2.6 -16.2 0 -32.4" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M815.3 247.4 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:2.4s"><path d="M815.3 262 q0.7 -16.2 0 -32.4" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M815.3 247.4 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="815.3" cy="229.6" r="3.0" fill="#ffffff"/>
 </g>
-<g class="pl" style="animation-delay:0.0s"><path d="M828.1 262 q2.7 -16.7 0 -33.4" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M828.1 247.0 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:0.0s"><path d="M828.1 262 q1.4 -16.7 0 -33.4" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M828.1 247.0 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="828.1" cy="228.6" r="3.1" fill="#9be15d"/>
 </g>
-<g class="pl" style="animation-delay:0.4s"><path d="M840.8 262 q-0.2 -13.2 0 -26.3" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M840.8 250.2 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
+<g class="pl" style="animation-delay:0.4s"><path d="M840.8 262 q-2.9 -13.2 0 -26.3" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M840.8 250.2 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
 <circle cx="840.8" cy="235.7" r="1.8" fill="#5f9e3a"/>
 </g>
-<g class="pl" style="animation-delay:0.8s"><path d="M853.6 262 q-1.4 -7.6 0 -15.2" stroke="#5f9e3a" stroke-width="1.8" fill="none"/><path d="M853.6 255.2 q5 -3 7 -8 q-6 1 -7 8Z" fill="#5f9e3a"/>
-<circle cx="853.6" cy="246.8" r="1.8" fill="#5f9e3a"/>
-</g>
+<path d="M853.6 262 l-2 -3 M853.6 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
 <g transform="translate(300 248)" fill="#0b0b10"><ellipse cx="10" cy="9" rx="10" ry="6"/><circle cx="20" cy="2" r="5"/><path d="M17 -2 l1 -5 l3 4Z M21 -2 l2 -5 l2 5Z"/><path class="tl" d="M0 8 q-8 -2 -6 -12" stroke="#0b0b10" stroke-width="2.4" fill="none"/></g>
-<text x="18" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#0f1d2b">MAHARASHTRA, INDIA · 19°C · CLEAR · 7:45 AM</text>
+<text x="18" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#0f1d2b">MAHARASHTRA, INDIA · 28°C · PARTLY CLOUDY · 1:37 PM</text>
 <text x="18" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#d9d2b8" opacity=".8">github.com/avadhutgiri12</text>
-<text x="862" y="288" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#d9d2b8" opacity=".85">each plant is a week of contributions · 274 this year</text>
+<text x="862" y="288" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#d9d2b8" opacity=".85">each plant is a week of contributions · 272 this year</text>
 </g>
 <rect x=".5" y=".5" width="879" height="299" rx="14" fill="none" stroke="#24384a" stroke-opacity=".35"/>
 </svg>
