@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Living scene: CLEAR over MAHARASHTRA, INDIA">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Living scene: MOSTLY CLEAR over MAHARASHTRA, INDIA">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7fd0"/><stop offset=".6" stop-color="#6fb2e8"/><stop offset="1" stop-color="#bfe3f5"/></linearGradient>
 <radialGradient id="glow"><stop offset="0" stop-color="#fff6c8" stop-opacity=".55"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient>
@@ -99,7 +99,7 @@
 </g>
 <path d="M853.6 262 l-2 -3 M853.6 262 l2 -3" stroke="#5e8f3a" stroke-width="1.2"/>
 <g transform="translate(300 248)" fill="#0b0b10"><ellipse cx="10" cy="9" rx="10" ry="6"/><circle cx="20" cy="2" r="5"/><path d="M17 -2 l1 -5 l3 4Z M21 -2 l2 -5 l2 5Z"/><path class="tl" d="M0 8 q-8 -2 -6 -12" stroke="#0b0b10" stroke-width="2.4" fill="none"/></g>
-<text x="18" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#0f1d2b">MAHARASHTRA, INDIA · 19°C · CLEAR · 7:41 AM</text>
+<text x="18" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#0f1d2b">MAHARASHTRA, INDIA · 29°C · MOSTLY CLEAR · 3:23 PM</text>
 <text x="18" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#d9d2b8" opacity=".8">github.com/avadhutgiri12</text>
 <text x="862" y="288" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#d9d2b8" opacity=".85">each plant is a week of contributions · 295 this year</text>
 </g>
