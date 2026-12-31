@@ -368,25 +368,25 @@
   "2026-12-28": 0,
   "2026-12-29": 12,
   "2026-12-30": 2,
-  "2026-12-31": 0
+  "2026-12-31": 6
  },
  "langs": {
   "Batchfile": 9566,
   "C#": 22448,
-  "CSS": 380638,
+  "CSS": 381956,
   "Dockerfile": 582,
-  "HTML": 903926,
-  "JavaScript": 3172823,
+  "HTML": 904222,
+  "JavaScript": 3199772,
   "Kotlin": 51170,
   "PLpgSQL": 113956,
-  "PowerShell": 5316,
+  "PowerShell": 5496,
   "Procfile": 22,
   "Python": 231134,
   "Ruby": 1429,
   "Shell": 11966,
   "Standard ML": 1098,
   "Swift": 1232,
-  "TypeScript": 1465104
+  "TypeScript": 1466666
  },
  "projects": [
   {
@@ -498,14 +498,14 @@
    "description": "My personal portfolio and case studies \u2013 Next.js + Tailwind CSS",
    "language": "HTML",
    "languages": {
-    "CSS": 72167,
+    "CSS": 72903,
     "HTML": 292883,
     "JavaScript": 559,
     "Standard ML": 458,
-    "TypeScript": 228188
+    "TypeScript": 229750
    },
    "name": "Portfolio",
-   "pushed_at": "2026-12-22T17:33:02Z",
+   "pushed_at": "2026-12-31T09:04:52Z",
    "stars": 0,
    "topics": [
     "nextjs",
@@ -514,14 +514,14 @@
    ]
   }
  ],
- "updated": "2026-12-31T12:04+05:30",
+ "updated": "2026-12-31T20:50+05:30",
  "weather": {
-  "cloud": 3,
+  "cloud": 1,
   "code": 0,
-  "is_day": 1,
+  "is_day": 0,
   "sunrise": "2026-12-31T06:52",
   "sunset": "2026-12-31T17:55",
-  "temp": 28,
-  "wind": 10.2
+  "temp": 24,
+  "wind": 10.0
  }
 }
